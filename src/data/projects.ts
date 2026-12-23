@@ -6,7 +6,7 @@ export const projects: {
   summary: L;
   tags: string[];
   outcomes: L[];
-  links?: { label: string; url: string }[];
+  links: { label: string; url: string }[];
   featured?: boolean;
 }[] = [
   {

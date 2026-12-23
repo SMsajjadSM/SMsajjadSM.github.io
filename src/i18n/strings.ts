@@ -1,0 +1,38 @@
+import type { L } from '../types';
+
+// All UI labels. Add a key here, then use t('key').
+export const strings = {
+  'nav.home': { fa: 'خانه', en: 'Home' },
+  'nav.about': { fa: 'درباره من', en: 'About' },
+  'nav.skills': { fa: 'مهارت‌ها', en: 'Skills' },
+  'nav.work': { fa: 'سوابق و پروژه‌ها', en: 'Work' },
+  'nav.articles': { fa: 'مقالات', en: 'Articles' },
+  'nav.contact': { fa: 'تماس', en: 'Contact' },
+  'home.cta.work': { fa: 'مشاهده رزومه', en: 'View resume' },
+  'home.cta.articles': { fa: 'خواندن مقالات', en: 'Read articles' },
+  'home.highlights': { fa: 'چند نکته مهم', en: 'Highlights' },
+  'home.featured': { fa: 'پروژه‌های منتخب', en: 'Featured projects' },
+  'home.latest': { fa: 'تازه‌ترین مقالات', en: 'Latest articles' },
+  'about.philosophy': { fa: 'نگاه مهندسی', en: 'Engineering philosophy' },
+  'about.education': { fa: 'تحصیلات', en: 'Education' },
+  'about.facts': { fa: 'در یک نگاه', en: 'Quick facts' },
+  'about.background': { fa: 'پیشینه', en: 'Background' },
+  'work.experience': { fa: 'سوابق کاری', en: 'Experience' },
+  'work.projects': { fa: 'پروژه‌ها', en: 'Projects' },
+  'work.outcomes': { fa: 'نتایج کلیدی', en: 'Key outcomes' },
+  'work.present': { fa: 'اکنون', en: 'Present' },
+  'articles.search': { fa: 'جستجو در مقالات…', en: 'Search articles…' },
+  'articles.all': { fa: 'همه', en: 'All' },
+  'articles.empty': { fa: 'مقاله‌ای پیدا نشد. عبارت یا برچسب دیگری را امتحان کنید.', en: 'No articles match. Try another phrase or tag.' },
+  'articles.back': { fa: 'بازگشت به مقالات', en: 'Back to articles' },
+  'articles.minRead': { fa: 'دقیقه مطالعه', en: 'min read' },
+  'articles.notFound': { fa: 'این مقاله وجود ندارد.', en: 'This article does not exist.' },
+  'contact.intro': { fa: 'ایمیل یا شبکه‌های زیر را برای شروع گفتگو انتخاب کنید.', en: 'Pick an email or network below to start a conversation.' },
+  'copy': { fa: 'کپی', en: 'Copy' },
+  'copied': { fa: 'کپی شد', en: 'Copied' },
+  'menu.toggle': { fa: 'منو', en: 'Menu' },
+  'theme.toggle': { fa: 'تغییر پوسته', en: 'Toggle theme' },
+  'lang.toggle': { fa: 'English', en: 'فارسی' },
+  'footer.built': { fa: 'ساخته‌شده با React و Vite', en: 'Built with React and Vite' },
+} satisfies Record<string, L>;
+export type StrKey = keyof typeof strings;
